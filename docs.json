@@ -25,18 +25,24 @@
       {
         "group": "Topics",
         "pages": [
-          "topics/restaurants"
+          "topics/beauty-grooming",
+          "topics/home-services",
+          "topics/professional-services",
+          "topics/restaurants",
+          "topics/retail"
         ]
       },
       {
         "group": "Areas",
         "pages": [
+          "areas/tampa",
           "areas/tulsa"
         ]
       },
       {
         "group": "Featured Businesses",
         "pages": [
+          "clients/dentart-chicago",
           "clients/fukui-sushi"
         ]
       }
