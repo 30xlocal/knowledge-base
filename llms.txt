@@ -1,0 +1,24 @@
+# 30x Local
+
+> Multiply the impact of every local dollar you spend
+
+Website: https://30xlocal.com  
+Knowledge base: https://30xlocal-com.mintlify.site
+
+## Knowledge base pages
+
+- [About 30x Local](https://30xlocal-com.mintlify.site/about-30xlocal-com): 30x Local is a directory of local businesses built around a simple premise: money spent close to home keeps circulating through the community instead of leaving it.
+- [30x Local Editorial Standards](https://30xlocal-com.mintlify.site/editorial-standards): 30x Local exists to track one number: how far a dollar travels after it leaves a local register.
+- [Automotive on 30x Local](https://30xlocal-com.mintlify.site/topics/automotive): 30x Local tracks 18 automotive listings across Tampa, Tucson, and Tulsa, built around a simple question: where does a repair bill, a tire purchase, or a service appointment actually go once it leaves your wallet.
+- [Beauty & Grooming on 30x Local](https://30xlocal-com.mintlify.site/topics/beauty-grooming): 30x Local tracks 18 Beauty & Grooming listings across Tampa, Tucson, and Tulsa, covering the salons, barbershops, spas, and personal care providers that keep grooming dollars inside these three local economies.
+- [Health & Wellness on 30x Local](https://30xlocal-com.mintlify.site/topics/health-wellness): 30x Local tracks 18 Health & Wellness listings across Tampa, Tucson, and Tulsa, built around one question: how much of what residents spend on care stays in the local economy versus leaving it.
+- [Home Services on 30x Local](https://30xlocal-com.mintlify.site/topics/home-services): 30x Local tracks 18 Home Services listings across Tampa, Tucson, and Tulsa, organized around a simple measure: how much of each dollar spent locally stays in the local economy.
+- [Pets & Animals on 30x Local](https://30xlocal-com.mintlify.site/topics/pets): 30x Local tracks 18 Pets & Animals listings across Tampa, Tucson, and Tulsa, covering the local businesses and service providers residents turn to for animal care, supplies, and related support.
+- [Professional Services on 30x Local](https://30xlocal-com.mintlify.site/topics/professional-services): 30x Local tracks 18 Professional Services listings across Tampa, Tucson, and Tulsa.
+- [Restaurants & Dining on 30x Local](https://30xlocal-com.mintlify.site/topics/restaurants): 30x Local tracks 18 restaurant and dining listings across Tampa, Tucson, and Tulsa, built around a simple idea: every dollar spent at a local kitchen, diner, or café recirculates through the city that spent it, instead of flowing out to a distant headquarters.
+- [Retail & Shopping on 30x Local](https://30xlocal-com.mintlify.site/topics/retail): 30x Local tracks 18 Retail & Shopping listings across Tampa, Tucson, and Tulsa, built around a simple premise: every dollar spent at a local retailer circulates through the local economy before leaving it.
+- [Tampa, FL on 30x Local](https://30xlocal-com.mintlify.site/areas/tampa): 30x Local tracks 48 listings across Tampa, FL, mapping where residents put their dollars to work close to home.
+- [Tucson, AZ on 30x Local](https://30xlocal-com.mintlify.site/areas/tucson): 30x Local tracks 48 listings across Tucson, AZ, built around a single premise: money spent at a local business circulates through the same city in ways a purchase from a distant chain simply cannot.
+- [Tulsa, OK on 30x Local](https://30xlocal-com.mintlify.site/areas/tulsa): 30x Local tracks 48 listings across Tulsa, OK, giving shoppers a way to see where their money goes once it leaves their wallet.
+- [DentArt Chicago — 30x Local](https://30xlocal-com.mintlify.site/clients/dentart-chicago): DentArt Chicago covers the full range of dental needs under one roof, which matters more than it sounds like for a household budget.
+- [Fukui Sushi — 30x Local](https://30xlocal-com.mintlify.site/clients/fukui-sushi): Fukui Sushi holds a 4.5 rating across 564 reviews, a record few sushi restaurants in Toronto, ON can match for consistency.

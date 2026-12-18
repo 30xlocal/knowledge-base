@@ -25,8 +25,11 @@
       {
         "group": "Topics",
         "pages": [
+          "topics/automotive",
           "topics/beauty-grooming",
+          "topics/health-wellness",
           "topics/home-services",
+          "topics/pets",
           "topics/professional-services",
           "topics/restaurants",
           "topics/retail"
@@ -36,6 +39,7 @@
         "group": "Areas",
         "pages": [
           "areas/tampa",
+          "areas/tucson",
           "areas/tulsa"
         ]
       },
